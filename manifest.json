@@ -1,15 +1,20 @@
 {
-  "name": "FastaOne — Nyumba, Hosteli, Fremu & Usafiri",
+  "name": "FastaOne",
   "short_name": "FastaOne",
   "description": "Pata nyumba, vyumba, hosteli, fremu, guest house na usafiri wa mizigo kwa haraka.",
-  "start_url": "./index.html",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#0b192c",
   "theme_color": "#0b192c",
-  "orientation": "portrait",
   "icons": [
     {
-      "src": "https://cdn-icons-png.flaticon.com/512/609/609803.png",
+      "src": "fastaone-logo-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "fastaone-logo-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
