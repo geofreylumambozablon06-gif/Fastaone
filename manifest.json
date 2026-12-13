@@ -2,7 +2,7 @@
   "name": "FastaOne",
   "short_name": "FastaOne",
   "description": "Pata nyumba, vyumba, hosteli, fremu, guest house na usafiri wa mizigo kwa haraka.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0b192c",
   "theme_color": "#0b192c",
